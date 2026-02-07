@@ -1,0 +1,84 @@
+/**
+ * MEDIA
+ * 
+ * Ana sehife
+ *  manset
+ *  kateqoriyalara gore her bolmede 4 xeber
+ *  menyu / kateqriyalar
+ *  xeberin oxunma sehifesi
+ *  elaqe
+ *  serhler
+ *  oxsar xeberler
+ *  en cox oxunan xeberler
+ *  like, dislike
+ *  axtaris
+ *  reklam hisseleri
+ *  coxlu dil
+ * 
+ * Admin panele
+ *  giris
+ *      meni unutma
+ *  dashboard, statistika
+ *  adminler (crud)
+ *  kateqoriya (crud)
+ *  serhler
+ *  postlar (crud)
+ *  reklamlar (crud)
+ *  ismariclar (bildiris)
+ */
+
+istifadeciler
+adminler
+kateqoriyalar
+xeberler
+serhler
+reklamlar
+elaqe (mesajlar)
+abunelik
+
+
+users
+id, status, fullname
+
+permissions
+id, title
+1   postlara_baxa_biler
+2   post_yarada_biler
+3   post_redakte_ede_biler
+
+user_types
+id, title
+1   user
+2   moderator
+3   biznes
+4   manager
+
+user_type_permissions
+user_type_id, permission_id
+1             1
+1             3
+
+eltun
+
+eltun
+eltun123
+eltun2004
+eltun_tek
+
+eltun567
+
+e.l.t.u.n
+
+select * from users where password = '123' and email = '1' or phone = '1' or username = '1';
+
+
+id  parent_id   title
+1   null        geyim
+2   1           godekce
+3   2           yazliq
+4   2           qisliq
+5   1           salvar
+
+komandir run:migrations
+
+komandir run:seeders

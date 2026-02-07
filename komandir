@@ -1,0 +1,19 @@
+#!usr/bin/ php
+<?php
+
+include './config/database.php';
+include './lib/db.php';
+include './app/commands/migration_executer.php';
+include './app/commands/seeder_executer.php';
+
+$meqsed = end($argv);
+
+list($command, $target) = explode(":", $meqsed);
+
+if ( $target === 'migration' ) {
+    migration_executer();
+} else if ($target === 'seeder') {
+    seeder_executer();
+} else {
+    echo "$target adli hedef yoxdur!!!!";
+}
